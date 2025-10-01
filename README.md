@@ -30,7 +30,7 @@
 
 - [SymptoCheckAI](https://github.com/MohammedAdam240604/SymptoCheckAI) – AI-powered healthcare symptom checker  
 - [CareerCraftAI](https://github.com/MohammedAdam240604/CareerCraftAI) – AI-powered career recommendation system  
-- [AdamApplication](https://github.com/MohammedAdam240604/AdamApplication) – Android application (Kotlin/Java)  
+- [Android-Application-Implements-Multithreading](https://github.com/MohammedAdam240604/Android-Application-Implements-Multithreading) – Android-Application-Implements-Multithreading (Kotlin/Java)  
 - [build-your-own-x (fork)](https://github.com/MohammedAdam240604/build-your-own-x) – Exploring deep computer science concepts  
 - *(Upcoming)* **Frappe-Contributions** – Documenting my open-source pull requests  
 
